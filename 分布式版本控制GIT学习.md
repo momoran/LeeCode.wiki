@@ -50,16 +50,16 @@ GIT就是解决版本管理问题的一个工具，可以通过打标签加入�
 |关联远程仓库|git remote add origin git@ghttps://github.com/momoran/LeeCode/learngit.git|
 |推送代码|git push -u origin master 将当前分支master推送到远程|
 |查看远程库信息|git remote -v|
-|解除本地和远程的绑定关系，并非物理上的删除了远程库|git remote rm <name>|
+|解除本地和远程的绑定关系，并非物理上的删除了远程库|git remote rm \<name\>|
 |将远程库克隆到本地库|git clone 地址|
-|切换分支|git switch -c dev; git checkout <branch>|
+|切换分支|git switch -c dev; git checkout \<branch\>|
 |查看分支|git branch|
-|创建分支|git branch <name>|
-|合并某分支到当前分支|git merge <name>|
-|删除分支|git branch -D <name>|
+|创建分支|git branch \<name\>|
+|合并某分支到当前分支|git merge \<name\>|
+|删除分支|git branch -D \<name\>|
 |存储修改|git stash（存储当前修改，然后切换到另一个分支进行修改，修改完之后在切回原有分支）; git stash list 工作区列表|
 |恢复存储内容|git stash apply 恢复后stash不删除，git stash drop删; git stash pop 恢复后删除|
-|丢弃没有合并过的分支|git branch -d <name>|
+|丢弃没有合并过的分支|git branch -d \<name\>|
 |打标签|git tag \<tag\> \<commit id\>|
 |查看所有标签|git tag|
 
@@ -88,7 +88,7 @@ GIT就是解决版本管理问题的一个工具，可以通过打标签加入�
 
 * 本地仓库运行下面的命令
 
-    git remote add origin git@github.com:michaelliao/learngit.git
+    git remote add origin git@github.com/momoran/LeeCode/learngit.git
 
 origin表示的是远程仓库的名字，后面链接表示关联的远程仓库的地址
 
