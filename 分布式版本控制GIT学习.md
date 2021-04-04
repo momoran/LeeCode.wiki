@@ -60,7 +60,7 @@ GIT就是解决版本管理问题的一个工具，可以通过打标签加入�
 |存储修改|git stash（存储当前修改，然后切换到另一个分支进行修改，修改完之后在切回原有分支）; git stash list 工作区列表|
 |恢复存储内容|git stash apply 恢复后stash不删除，git stash drop删; git stash pop 恢复后删除|
 |丢弃没有合并过的分支|git branch -d <name>|
-|打标签|git tag <tag> <commit id>|
+|打标签|git tag \<tag\> \<commit id\>|
 |查看所有标签|git tag|
 
 
