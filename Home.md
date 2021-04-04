@@ -30,9 +30,9 @@ GIT就是解决版本管理问题的一个工具，可以通过打标签加入�
 
 * 添加文件到git仓库，分成两步
 
-Step1：使用命令git add <file>, 注意，可反复多次使用，添加多个文件；
+>>Step1：使用命令git add <file>, 注意，可反复多次使用，添加多个文件；
 
-Step2：使用命令git commit -m <message>，完成。
+>>Step2：使用命令git commit -m <message>，完成。
 
 # 常用的git命令
 ---
@@ -86,7 +86,7 @@ Step2：使用命令git commit -m <message>，完成。
 
 创建SSH Key。在用户主目录下，看看有没有.ssh目录，如果有，再看看这个目录下有没有id_rsa和id_rsa.pub这两个文件，如果已经有了，可直接跳到下一步。如果没有，打开Shell（Windows下打开Git Bash），创建SSH Key：
 
-ssh-keygen -t rsa -C youremail@example.com
+>>ssh-keygen -t rsa -C youremail@example.com
 
 需要把邮件地址换成你自己的邮件地址，然后一路回车，使用默认值即可，由于这个Key也不是用于军事目的，所以也无需设置密码。
 
@@ -106,7 +106,7 @@ ssh-keygen -t rsa -C youremail@example.com
 
 * 本地仓库运行下面的命令
 
-git remote add origin git@github.com:michaelliao/learngit.git
+>>git remote add origin git@github.com:michaelliao/learngit.git
 
 origin表示的是远程仓库的名字，后面链接表示关联的远程仓库的地址
 
