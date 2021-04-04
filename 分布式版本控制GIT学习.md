@@ -35,9 +35,10 @@ GIT就是解决版本管理问题的一个工具，可以通过打标签加入�
 >>Step2：使用命令git commit -m <message>，完成。
 
 # 常用的git命令
----
->掌握工作区状态	        git status
----
+| 作用 | 命令|
+|:----:|:----|
+|掌握工作区状态|git status|
+
 >显示历史更新记录(最近到最远)	git log; git log --pretty=oneline  (简略版)
 ---
 >历史版本切换	        git reset --hard commit_id(HEAD 指向的版本就是当前版本，上一个版本是HEAD^，网上多个版本对应的则是HEAD~100(100表示上移的版本数))
