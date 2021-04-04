@@ -23,12 +23,12 @@ GIT就是解决版本管理问题的一个工具，可以通过打标签加入�
 
 # 如何创建版本库？
 
-1. 选择一个合适的地方，创建一个空目录
+* 选择一个合适的地方，创建一个空目录
 
-2. 它通过git init 命令把这个目录编程git可以管理的仓库（当前目录下会多一个.git的目录，这个目录是git来跟踪管理版本库，默认是隐藏的）
+* 它通过git init 命令把这个目录编程git可以管理的仓库（当前目录下会多一个.git的目录，这个目录是git来跟踪管理版本库，默认是隐藏的）
 （ps：版本控制系统只能跟踪文本文件的改动，）
 
-3. 添加文件到git仓库，分成两步
+* 添加文件到git仓库，分成两步
 
 Step1：使用命令git add <file>, 注意，可反复多次使用，添加多个文件；
 
@@ -102,9 +102,9 @@ ssh-keygen -t rsa -C youremail@example.com
 
 # 关联远程仓库
 
-1. Github创建一个新的git仓库
+* Github创建一个新的git仓库
 
-2. 本地仓库运行下面的命令
+* 本地仓库运行下面的命令
 
 git remote add origin git@github.com:michaelliao/learngit.git
 
