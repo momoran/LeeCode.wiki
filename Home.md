@@ -37,47 +37,47 @@ Step2：使用命令git commit -m <message>，完成。
 # 常用的git命令
 ---
 >掌握工作区状态	        git status
-
+---
 >显示历史更新记录(最近到最远)	git log; git log --pretty=oneline  (简略版)
-
+---
 >历史版本切换	        git reset --hard commit_id(HEAD 指向的版本就是当前版本，上一个版本是HEAD^，网上多个版本对应的则是HEAD~100(100表示上移的版本数))
-
+---
 >记录每次操作的命令	git reflog（回到未来版本，找到未来版本的ID）
-
+---
 >显示差异	                git diff（查看工作区和暂存区的差异; git diff --cached查看暂存区和仓库差异; git diff HEAD -- file查看工作区和仓库的差异
-
+---
 >丢弃工作区的修改	        git checkout – file;提交过修改用git reset进行回退;未提交则用git checkout
-
+---
 >版本库删除文件	        git rm file（删除工作区+暂存区文件）
-
+---
 >关联远程仓库	        git remote add origin git@github.com:michaelliao/learngit.git
-
->推送代码	                git push -u origin master 将当前分支master推送到远程
-
+---
+>推送代码                git push -u origin master 将当前分支master推送到远程
+---
 >查看远程库信息	        git remote -v
-
+---
 >解除本地和远程的绑定关系，并非物理上的删除了远程库	git remote rm <name>
-
+---
 >将远程库克隆到本地库	git clone 地址
-
+---
 >切换分支	                git switch -c dev; git checkout <branch>
-
+---
 >查看分支	                git branch
-
+---
 >创建分支	                git branch <name>
-
+---
 >合并某分支到当前分支	git merge <name>
-
+---
 >删除分支	                git branch -D <name>
-
+---
 >存储修改	                git stash（存储当前修改，然后切换到另一个分支进行修改，修改完之后在切回原有分支）; git stash list 工作区列表
-
->恢复存储内容	        git stash apply 恢复后stash不删除，git stash drop删; git stash pop 恢复后删除
-
+---
+>恢复存储内容                    git stash apply 恢复后stash不删除，git stash drop删; git stash pop 恢复后删除
+---
 >丢弃没有合并过的分支	git branch -d <name>
-
+---
 >打标签	                git tag <tag> <commit id>
-
+---
 >查看所有标签	        git tag
 
 ---
