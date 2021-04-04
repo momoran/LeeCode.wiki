@@ -70,7 +70,7 @@ Git的标签虽然是版本库的快照，但其实它就是指向某个commit�
 
 # 参考资料
 
-廖雪峰GIT教程<https://www.liaoxuefeng.com/wiki/896043488029600>
+[廖雪峰GIT教程](https://www.liaoxuefeng.com/wiki/896043488029600)
 
 
 
