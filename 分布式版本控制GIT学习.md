@@ -47,7 +47,7 @@ GIT就是解决版本管理问题的一个工具，可以通过打标签加入�
 |显示差异|git diff（查看工作区和暂存区的差异; git diff --cached查看暂存区和仓库差异; git diff HEAD -- file查看工作区和仓库的差异|
 |丢弃工作区的修改|git checkout – file;提交过修改用git reset进行回退;未提交则用git checkout|
 |版本库删除文件|git rm file（删除工作区+暂存区文件）|
-|关联远程仓库|git remote add origin git@ghttps://github.com/momoran/LeeCode/learngit.git|
+|关联远程仓库|git remote add origin git@https://github.com/momoran/LeeCode/learngit.git|
 |推送代码|git push -u origin master 将当前分支master推送到远程|
 |查看远程库信息|git remote -v|
 |解除本地和远程的绑定关系，并非物理上的删除了远程库|git remote rm \<name\>|
